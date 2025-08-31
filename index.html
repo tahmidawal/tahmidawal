@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tahmid Awal • Portfolio</title>
+    <meta name="description" content="Portfolio of Tahmid Awal — CS PhD student at Tufts, working at the intersection of Physics and Machine Learning.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="logo" href="#hero" aria-label="Go to top">
+          <span class="logo-mark" aria-hidden="true">TA</span>
+          <span class="logo-text">Tahmid Awal</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+          <ul id="nav-list" class="nav-list">
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zm10.45 14.32l1.79 1.8 1.41-1.41-1.8-1.79-1.4 1.4zM12 4V1h-0v3h0zm0 19v-3h0v3h0zM4 12H1v0h3v0zm19 0h-3v0h3v0zM6.76 19.16l-1.42 1.42-1.79-1.8 1.41-1.41 1.8 1.79zM19.16 6.76l1.42-1.42 1.79 1.8-1.41 1.41-1.8-1.79zM12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.64 13a9 9 0 01-10.6-10.6 9 9 0 1010.6 10.6z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section id="hero" class="section hero" aria-labelledby="hero-title">
+        <div class="container hero-inner reveal">
+          <div class="hero-copy">
+            <h1 id="hero-title" class="gradient-text">Hi, I’m Tahmid Awal.</h1>
+            <p class="hero-sub">Computer Science PhD student at Tufts. I build physics-informed ML systems, intelligent agents, and tools that accelerate scientific discovery.</p>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#projects">View Projects</a>
+              <a class="btn ghost" href="mailto:taawal@davidson.edu">Email me</a>
+            </div>
+            <ul class="quick-meta">
+              <li>Based in Greater Boston, MA</li>
+              <li><a class="text-link" href="#contact">LinkedIn</a> • <a class="text-link" href="#contact">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orb orb-a"></div>
+            <div class="orb orb-b"></div>
+            <div class="grid-bg"></div>
+            <img class="hero-img" src="./image.png" alt="Photo of Tahmid Awal" />
+          </div>
+        </div>
+      </section>
+
+      <section id="interests" class="section" aria-labelledby="interests-title">
+        <div class="container">
+          <h2 id="interests-title" class="section-title">Interests</h2>
+          <p class="section-lead">Shaped by research in nuclear physics, scientific ML, and real-world systems engineering.</p>
+          <div class="cards-grid">
+            <article class="card reveal">
+              <h3>Physics-Informed ML</h3>
+              <p>Numerical PDEs, super resolution, data-driven simulators aligned with conservation laws.</p>
+              <ul class="tags"><li>PDEs</li><li>PINNs</li><li>SR</li></ul>
+            </article>
+            <article class="card reveal">
+              <h3>Scientific Representation Learning</h3>
+              <p>Autoencoders and contrastive methods for compression, anomaly detection, and structure discovery.</p>
+              <ul class="tags"><li>Autoencoders</li><li>Contrastive</li><li>Compression</li></ul>
+            </article>
+            <article class="card reveal">
+              <h3>LLM Agents for Science</h3>
+              <p>Agentic workflows to orchestrate experiments and validate theory with notebooks.</p>
+              <ul class="tags"><li>Agents</li><li>LLMs</li><li>Reproducibility</li></ul>
+            </article>
+            <article class="card reveal">
+              <h3>Particle Track Reconstruction</h3>
+              <p>Transformer-based models (e.g., SnowflakeNet) for incomplete ATTPC track recovery.</p>
+              <ul class="tags"><li>Transformers</li><li>TPC</li><li>Nuclear Physics</li></ul>
+            </article>
+            <article class="card reveal">
+              <h3>MLOps & Efficient Research</h3>
+              <p>Search, automation, and evaluation tooling that compounds iteration speed.</p>
+              <ul class="tags"><li>Hyperopt</li><li>Tracking</li><li>CI</li></ul>
+            </article>
+            <article class="card reveal">
+              <h3>Applied AI for Impact</h3>
+              <p>Education technology, data platforms, and accessible tooling for emerging communities.</p>
+              <ul class="tags"><li>EdTech</li><li>LLMs</li><li>Ecosystems</li></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt" aria-labelledby="projects-title">
+        <div class="container">
+          <h2 id="projects-title" class="section-title">Current Projects</h2>
+          <div class="projects-grid">
+            <article class="project card reveal">
+              <header>
+                <h3>Super Resolution for Numeric PDEs</h3>
+                <ul class="tags compact"><li>PDE</li><li>SR</li><li>Physics</li></ul>
+              </header>
+              <p>Learning to enhance coarse numerical solutions while preserving physical fidelity and stability constraints.</p>
+            </article>
+            <article class="project card reveal">
+              <header>
+                <h3>Numeric Data Compression via ML Autoencoders</h3>
+                <ul class="tags compact"><li>Autoencoder</li><li>Compression</li><li>Scientific ML</li></ul>
+              </header>
+              <p>Compact representations for high-throughput scientific signals and fields with controllable distortion.</p>
+            </article>
+            <article class="project card reveal">
+              <header>
+                <h3>PhyLLM</h3>
+                <ul class="tags compact"><li>LLM Agents</li><li>Notebooks</li><li>Validation</li></ul>
+              </header>
+              <p>An agentic system to automate theoretical physics validation workflows inside notebooks.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="research-title">
+        <div class="container">
+          <h2 id="research-title" class="section-title">Research & Publications</h2>
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="time">In Preparation</div>
+              <div class="content">
+                <h3>Testing Neutron Interaction Simulations with Scattering Data from Plastic Scintillators</h3>
+                <p><em>Anthony Kuchera, Warren Rogers, Tahmid Awal, Olivia Guarinello</em></p>
+              </div>
+            </article>
+            <article class="timeline-item reveal">
+              <div class="time">2022 — Present • ALPhA Lab</div>
+              <div class="content">
+                <h3>Transformer models for particle track reconstruction</h3>
+                <p>Applying SnowflakeNet-like architectures to ATTPC data to reconstruct incomplete tracks from nuclear reactions. Core of my honors thesis at Davidson College Physics.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section alt" aria-labelledby="experience-title">
+        <div class="container">
+          <h2 id="experience-title" class="section-title">Experience</h2>
+          <div class="cards-grid">
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>PlansynsAI • CTO</h3>
+                <span class="meta">Present • <a href="https://plansync.ai" target="_blank" rel="noopener">plansync.ai</a></span>
+              </header>
+              <ul class="bullets">
+                <li>Leading engineering and product for an AI-native planning platform.</li>
+                <li>Driving agentic workflows that streamline execution for teams and research.</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>AccessibleAI • Cofounder & CTO</h3>
+                <span class="meta">Apr 2023 — Present • Davidson, NC</span>
+              </header>
+              <ul class="bullets">
+                <li>Built chatbot tutoring with Llama2 to democratize education (Bangladesh).</li>
+                <li>Integrated AutoML with Snowflake/StellarAI; automated ML pipelines.</li>
+                <li>Designed LLM-based data extraction for financial docs; +30% decision efficiency target.</li>
+                <li>Query search for Forest Systems; aimed 80% cut in data retrieval time.</li>
+                <li>Raised $50k VC + $10k Avinger Impact Fund for impact-driven tech.</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>DataShapes • ML Engineer Intern</h3>
+                <span class="meta">Nov 2022 — Aug 2023 • Remote</span>
+              </header>
+              <ul class="bullets">
+                <li>Automated RF anomaly detection with CNN autoencoders; deployed for spectrum monitoring.</li>
+                <li>Added waterfall visualizations; improved isolation and triage of signal anomalies.</li>
+                <li>Built Hyperopt-based MLOps for systematic R&D at DataShapes.</li>
+                <li>Developed contrastive clustering to label large unlabeled datasets with ~10% labels.</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>Ally Financial • Data Management Intern</h3>
+                <span class="meta">May 2023 — Aug 2023 • Remote</span>
+              </header>
+              <ul class="bullets">
+                <li>Deployed Streamlit apps for SAS data dictionaries; saved hundreds of analyst hours daily.</li>
+                <li>Delivered automation in Agile cycles; improved data accuracy via testing scripts.</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>MoNA Collaboration • Data Analyst Student Researcher</h3>
+                <span class="meta">May 2022 — Aug 2022 • Davidson, NC</span>
+              </header>
+              <ul class="bullets">
+                <li>Isolated neutron scattering events using C++/ROOT; improved drip line simulations.</li>
+                <li>Presented at APS Division of Nuclear Physics (Fall 2022).</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>ALPhA • Machine Learning Researcher</h3>
+                <span class="meta">Jan 2022 — May 2022 • Davidson, NC</span>
+              </header>
+              <ul class="bullets">
+                <li>Initiated PointNet for track point cloud classification; adopted by Davidson/MSU teams.</li>
+                <li>Presented at Verna Miller Case Symposium (Spring 2022).</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="leadership" class="section" aria-labelledby="leadership-title">
+        <div class="container">
+          <h2 id="leadership-title" class="section-title">Leadership & Teaching</h2>
+          <div class="cards-grid">
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>Teaching Assistant • Distributed Computing</h3>
+                <span class="meta">Current • with Noah Mendelson</span>
+              </header>
+              <p>Supporting instruction, mentoring, and evaluation in Distributed Computing.</p>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>Society of Physics Students • Vice President</h3>
+                <span class="meta">Aug 2021 — Dec 2022 • Davidson, NC</span>
+              </header>
+              <p>Organized seminars and outreach to expand physics learning and community.</p>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>Data CATS Student Consultant</h3>
+                <span class="meta">Aug 2021 — Present • Davidson, NC</span>
+              </header>
+              <p>Supported 20+ projects in analytics and ML; built resources for DS learning at Davidson.</p>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>NuevaCamp • Founder</h3>
+                <span class="meta">May 2021 — Present • Dhaka, Bangladesh</span>
+              </header>
+              <p>Data science community with 500+ learners; launched Computational Astrophysics course (150+ students).</p>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>Gonitzoggo • Academic Team Member</h3>
+                <span class="meta">May 2018 — Dec 2022 • Dhaka, Bangladesh</span>
+              </header>
+              <p>Maintained olympiad problem portal (5,000+ users); led Girls Math Camp with EMK Center.</p>
+            </article>
+            <article class="card reveal">
+              <header class="card-header">
+                <h3>CS/Physics Tutor & Lab Assistant</h3>
+                <span class="meta">Aug 2021 — Present • Davidson College</span>
+              </header>
+              <p>Guided experiments and tutoring across core physics/CS courses and tools.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title" class="section-title">Get in touch</h2>
+          <p class="section-lead">I’m always happy to chat about research, collaborations, or mentorship.</p>
+          <div class="contact-actions reveal">
+            <a class="btn primary" href="mailto:taawal@davidson.edu">taawal@davidson.edu</a>
+            <a class="btn ghost" href="https://linkedin.com" target="_blank" rel="noopener" title="Replace with your LinkedIn URL">LinkedIn</a>
+            <a class="btn ghost" href="https://github.com" target="_blank" rel="noopener" title="Replace with your GitHub URL">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Tahmid Awal</small>
+        <small>Built with care — dark-mode ready</small>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
